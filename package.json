@@ -1,0 +1,15 @@
+{
+  "name": "exlink",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ExLink — Digital Internship Verification Infrastructure (Student, HOD, HR portals)",
+  "scripts": {
+    "student": "npm run dev --prefix apps/student",
+    "hod": "npm run dev --prefix apps/hod",
+    "hr": "npm run dev --prefix apps/hr",
+    "install:student": "npm install --prefix apps/student",
+    "install:hod": "npm install --prefix apps/hod",
+    "install:hr": "npm install --prefix apps/hr",
+    "install:all": "npm run install:student && npm run install:hod && npm run install:hr"
+  }
+}
